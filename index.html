@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be's Perfect Alterations | Costa Mesa, CA</title>
+    <meta name="description" content="Expert clothing alterations, mending, and repair in Costa Mesa, CA. Reliable last-minute services and beautiful tailoring.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* CSS Variables for Theme */
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #c9a25b;
+            --bg-light: #fcfcfc;
+            --bg-dark: #1a252f;
+            --text-dark: #333333;
+            --text-light: #ffffff;
+            --border-color: #e2e8f0;
+            --font-heading: 'Cormorant Garamond', serif;
+            --font-body: 'Inter', sans-serif;
+            --transition: all 0.3s ease;
+        }
+
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, .logo {
+            font-family: var(--font-heading);
+            font-weight: 600;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: var(--text-light);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-size: 28px;
+            color: var(--primary-color);
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: var(--accent-color);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-color);
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            padding: 12px 28px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 14px;
+            border: 2px solid var(--primary-color);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: var(--primary-color);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--bg-dark) 0%, var(--primary-color) 100%);
+            color: var(--text-light);
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 54px;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 20px;
+            font-weight: 300;
+            max-width: 600px;
+            margin: 0 auto 40px;
+            color: #d1d8e0;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 80px 0;
+            background-color: var(--bg-light);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            color: var(--primary-color);
+            margin-bottom: 50px;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent-color);
+            margin: 15px auto 0;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .service-card {
+            background: var(--text-light);
+            padding: 40px;
+            border: 1px solid var(--border-color);
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            border-color: var(--accent-color);
+        }
+
+        .service-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+
+        .service-card p {
+            color: #666;
+            font-size: 15px;
+        }
+
+        /* Reviews Section */
+        .reviews {
+            padding: 80px 0;
+            background-color: var(--primary-color);
+            color: var(--text-light);
+        }
+
+        .reviews .section-title {
+            color: var(--text-light);
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .review-card {
+            background-color: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .review-card p {
+            font-style: italic;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .rating {
+            color: var(--accent-color);
+            font-weight: 600;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Info Section (Hours & Location) */
+        .info-section {
+            padding: 80px 0;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+
+        .info-block h3 {
+            font-size: 28px;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .hours-list li {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--border-color);
+            font-size: 16px;
+        }
+
+        .hours-list li:last-child {
+            border-bottom: none;
+        }
+
+        .hours-list .closed {
+            color: #999;
+        }
+
+        .contact-details p {
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        .contact-details .label {
+            font-weight: 600;
+            color: var(--primary-color);
+            display: block;
+            margin-bottom: 5px;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--bg-dark);
+            color: var(--text-light);
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        footer p {
+            font-size: 14px;
+            color: #888;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 40px;
+            }
+
+            .info-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Be's <span>Perfect</span> Alterations</div>
+                <ul class="nav-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#hours">Hours & Location</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Expert Tailoring & Perfect Fits</h1>
+            <p>From everyday mending to urgent, last-minute alterations, we provide precise, high-quality sewing services in Costa Mesa.</p>
+            <a href="#hours" class="btn">Visit The Shop</a>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>Clothing Alterations</h3>
+                    <p>Precise tailoring to ensure your garments fit you flawlessly. Whether it is taking in a seam, adjusting a hem, or tailoring a special occasion dress, we handle it with care.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Mending & Repair</h3>
+                    <p>Extend the life of your favorite clothes. We expertly repair tears, replace zippers, reattach buttons, and restore your garments to excellent condition.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Urgent Turnarounds</h3>
+                    <p>Need it quickly? We specialize in accommodating last-minute projects when you are pressed for time, without compromising on the final quality.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2 class="section-title">Client Experiences</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <p>"She is a pleasure to talk to and is a very talented seamstress."</p>
+                    <span class="rating">5-Star Review</span>
+                </div>
+                <div class="review-card">
+                    <p>"I needed a dress for a wedding and didn't have a ton of time to get it done so I decided to give Be another shot."</p>
+                    <span class="rating">5-Star Review</span>
+                </div>
+                <div class="review-card">
+                    <p>"I came in last minute with an urgent alteration project and Be was able to help me when other alteration places could not."</p>
+                    <span class="rating">5-Star Review</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="hours" class="info-section">
+        <div class="container info-grid">
+            
+            <div class="info-block">
+                <h3>Business Hours</h3>
+                <ul class="hours-list">
+                    <li><span>Monday</span> <span>9:00 AM - 2:00 PM</span></li>
+                    <li><span>Tuesday</span> <span>9:00 AM - 5:00 PM</span></li>
+                    <li><span>Wednesday</span> <span>9:00 AM - 5:00 PM</span></li>
+                    <li><span>Thursday</span> <span>9:00 AM - 5:00 PM</span></li>
+                    <li><span>Friday</span> <span>9:00 AM - 5:00 PM</span></li>
+                    <li><span>Saturday</span> <span>9:00 AM - 2:00 PM</span></li>
+                    <li class="closed"><span>Sunday</span> <span>Closed</span></li>
+                </ul>
+            </div>
+
+            <div class="info-block contact-details">
+                <h3>Location & Contact</h3>
+                <div>
+                    <span class="label">Address</span>
+                    <p>445 E 17th St, Unit L<br>Costa Mesa, CA 92627</p>
+                </div>
+                <br>
+                <div>
+                    <span class="label">Phone</span>
+                    <p><a href="tel:+19497229419">(949) 722-9419</a></p>
+                </div>
+                <br>
+                <div>
+                    <span class="label">Status</span>
+                    <p>Walk-ins Welcome</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="logo" style="font-size: 20px; margin-bottom: 15px;">Be's <span>Perfect</span> Alterations</div>
+            <p>&copy; 2026 Be's Perfect Alterations. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
